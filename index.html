@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Entry for the 404 Hackathon on haX.baby. Project: The Bolt House. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Bolt House: a haunted nut-sort 404 page. Built for the 404 Hackathon on haX.baby.">
+  <meta name="theme-color" content="#12090c">
+  <title>The Bolt House · Workshop Office</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%2312090c' stroke='%23b5562b' stroke-width='3'/><circle cx='16' cy='16' r='6' fill='%239dff7a'/></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="haunted-cabinet office-view">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <div class="brand">
+        <svg class="brand-icon" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="4 2"/>
+          <circle cx="16" cy="16" r="5" fill="var(--phosphor)"/>
+        </svg>
+        <span class="brand-title">The Bolt House</span>
+      </div>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="/" class="nav-link current" aria-current="page">Office</a>
+        <a href="/about/" class="nav-link">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main office-main" role="main">
+    <section class="office-intro" aria-labelledby="office-title">
+      <div class="status-indicator">
+        <span class="status-dot green"></span>
+        <span class="status-text">DISPATCH ROOM · OPERATIONAL (200 OK)</span>
+      </div>
+
+      <h1 id="office-title">The Bolt House Workshop Office</h1>
+      <p class="lead-text">
+        Every web address ever struck or forgotten leaves physical hardware behind. Here in the workshop, working routes hum quietly on their racks.
+      </p>
+
+      <div class="hook-assembly" aria-label="Damaged route clipboard">
+        <div class="brass-hook" aria-hidden="true">
+          <svg width="40" height="40" viewBox="0 0 40 40">
+            <path d="M20 4 C24 4 28 8 28 14 C28 20 22 24 20 26 L20 36" fill="none" stroke="var(--rust)" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="paper-tag">
+          <span class="tag-pin" aria-hidden="true"></span>
+          <span class="tag-label">DAMAGE REPORT</span>
+          <div class="tag-body">
+            <p><strong>ALERT:</strong> Unit shook loose in sub-corridor 4.</p>
+            <p class="tag-code">OUT OF ORDER: <a href="/ghost" class="tag-link">/ghost</a></p>
+            <p class="tag-note">Tap above to inspect the fallen machine.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="route-map-card" aria-label="Live Diagnostic Route Map">
+        <h2 class="card-heading">Diagnostic Route Map</h2>
+        <table class="route-table">
+          <thead>
+            <tr>
+              <th scope="col">HTTP Method & Path</th>
+              <th scope="col">Status Code</th>
+              <th scope="col">Destination</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="active-route">
+              <td><code>GET /</code></td>
+              <td><span class="badge badge-ok">200 OK</span></td>
+              <td>Workshop Office (you are here)</td>
+            </tr>
+            <tr class="about-route">
+              <td><code>GET /about/</code></td>
+              <td><span class="badge badge-ok">200 OK</span></td>
+              <td>Documentation & Archive</td>
+            </tr>
+            <tr class="ghost-route">
+              <td><code>GET /ghost</code></td>
+              <td><span class="badge badge-err">404 NOT FOUND</span></td>
+              <td><a href="/ghost" class="table-link">The Bolt House (fallen machine)</a></td>
+            </tr>
+            <tr class="deep-route">
+              <td><code>GET /deep/lost/page</code></td>
+              <td><span class="badge badge-err">404 NOT FOUND</span></td>
+              <td><a href="/deep/lost/page" class="table-link">Deep machine corridor</a></td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="route-instruction">
+          Judges & travelers: Follow any missing link above to examine the custom 404 machine room.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <p class="event-credit">Built for the 404 Hackathon · <a href="https://hax.baby" rel="noopener noreferrer">haX.baby</a></p>
+    </div>
+  </footer>
+</body>
+</html>

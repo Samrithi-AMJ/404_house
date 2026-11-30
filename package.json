@@ -1,0 +1,14 @@
+{
+  "name": "the-bolt-house",
+  "version": "1.0.0",
+  "description": "The Bolt House: a haunted nut-sort 404 page. Built for the 404 Hackathon on haX.baby.",
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/serve.js",
+    "test": "node tests/solver.test.js",
+    "check": "node scripts/check-404.js"
+  },
+  "keywords": ["404", "game", "hax-baby", "puzzle", "accessibility"],
+  "author": "The Bolt House Team",
+  "license": "MIT"
+}

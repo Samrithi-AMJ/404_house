@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Entry for the 404 Hackathon on haX.baby. Project: The Bolt House. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <meta name="description" content="The Bolt House: a haunted nut-sort 404 page. Built for the 404 Hackathon on haX.baby.">
+  <meta name="theme-color" content="#12090c">
+  <title>Lost in the Bolt House · 404</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%2312090c' stroke='%23b5562b' stroke-width='3'/><circle cx='16' cy='16' r='6' fill='%239dff7a'/></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="haunted-cabinet">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <div class="unit-tag" id="machine-unit-tag">UNIT /GHOST</div>
+      <div class="panel-lamp-group" aria-label="Machine indicator lamps">
+        <button type="button" class="panel-lamp" id="secret-lamp" aria-label="Inspection lamp (tap 3 times for secrets)" title="Panel Lamp">
+          <span class="lamp-glow"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main" role="main">
+    <section class="error-notice" aria-labelledby="error-heading">
+      <div class="error-badge" aria-hidden="true">404</div>
+      <h1 id="error-heading">404: This page doesn't exist.</h1>
+      <p class="error-desc" id="error-description">
+        The address you typed leads nowhere on this site. It may have moved or been mistyped.
+      </p>
+
+      <div class="route-hint" id="route-hint" aria-live="polite">
+        <!-- Fuzzy match suggestions will render here -->
+      </div>
+
+      <div class="escape-actions">
+        <a href="/" class="btn btn-primary" id="btn-home">Go to homepage</a>
+        <button type="button" class="btn btn-secondary" id="btn-back">Go back</button>
+      </div>
+    </section>
+
+    <noscript>
+      <div class="noscript-banner" role="alert">
+        <p><strong>JavaScript is disabled.</strong> The machine room cannot render interactive sorting, but you can safely return to the <a href="/">homepage</a>.</p>
+      </div>
+    </noscript>
+
+    <section class="machine-bay" id="machine-bay" aria-label="The Bolt House Machine Bay">
+      <!-- Game interactive elements will be mounted here in Phase 4 -->
+      <div id="game-container" class="game-container"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <p class="event-credit">Built for the 404 Hackathon · <a href="https://hax.baby" rel="noopener noreferrer">haX.baby</a></p>
+    </div>
+  </footer>
+
+  <div id="live-announcer" class="sr-only" aria-live="polite" aria-atomic="true"></div>
+
+  <script type="module" src="/js/main.js"></script>
+</body>
+</html>

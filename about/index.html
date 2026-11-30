@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Entry for the 404 Hackathon on haX.baby. Project: The Bolt House. -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The Bolt House: a haunted nut-sort 404 page. Built for the 404 Hackathon on haX.baby.">
+  <meta name="theme-color" content="#12090c">
+  <title>About · The Bolt House</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%2312090c' stroke='%23b5562b' stroke-width='3'/><circle cx='16' cy='16' r='6' fill='%239dff7a'/></svg>">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="haunted-cabinet office-view">
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header" role="banner">
+    <div class="header-inner">
+      <div class="brand">
+        <svg class="brand-icon" width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="13" fill="none" stroke="currentColor" stroke-width="2.5" stroke-dasharray="4 2"/>
+          <circle cx="16" cy="16" r="5" fill="var(--phosphor)"/>
+        </svg>
+        <span class="brand-title">The Bolt House</span>
+      </div>
+      <nav class="nav-links" aria-label="Main Navigation">
+        <a href="/" class="nav-link">Office</a>
+        <a href="/about/" class="nav-link current" aria-current="page">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="site-main office-main" role="main">
+    <section class="about-section" aria-labelledby="about-title">
+      <h1 id="about-title">About The Bolt House</h1>
+      <p class="lead-text">
+        The Bolt House is an abandoned mechanical depot where deleted web resources are retained as physical apparatus.
+      </p>
+
+      <div class="card about-card">
+        <h2>The 404 Error Philosophy</h2>
+        <p>
+          A HTTP 404 error is not an absence—it is a physical disconnect. When a request hits a broken URL, the server shouldn't mask it with a redirect or pretend it succeeded with a 200 SPA shell. It should honestly declare status 404 while providing:
+        </p>
+        <ul>
+          <li><strong>Clear Orientation:</strong> An explanation in plain language with immediate escape routes.</li>
+          <li><strong>Intelligent Routing:</strong> Levenshtein distance matching against valid endpoints to suggest likely destinations.</li>
+          <li><strong>Tactile Repair:</strong> A deterministic sorting puzzle representing the mechanical re-alignment of the severed route.</li>
+          <li><strong>Full Accessibility:</strong> WCAG AA contrast, keyboard navigation, screen-reader announcements, and reduced-motion modes.</li>
+        </ul>
+      </div>
+
+      <div class="card escape-card">
+        <h2>Return to the Office</h2>
+        <p>Ready to return to the active workshop floor?</p>
+        <div class="escape-actions">
+          <a href="/" class="btn btn-primary">Return to Workshop Office</a>
+          <a href="/ghost" class="btn btn-secondary">Visit Missing Route (/ghost)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <p class="event-credit">Built for the 404 Hackathon · <a href="https://hax.baby" rel="noopener noreferrer">haX.baby</a></p>
+    </div>
+  </footer>
+</body>
+</html>

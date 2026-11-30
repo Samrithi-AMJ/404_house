@@ -1,0 +1,5 @@
+[build]
+  publish = "."
+
+# No redirects or rewrites.
+# Netlify will naturally serve /404.html with HTTP status 404 for any unmatched routes.

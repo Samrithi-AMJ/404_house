@@ -1,0 +1,32 @@
+/* The Bolt House - Core Stylesheet */
+:root {
+  --cabinet: #12090c;
+  --bone: #f1e6d6;
+  --ink: #ff5c61;
+  --phosphor: #9dff7a;
+  --rust: #b5562b;
+  --steel: #5b6670;
+  --spirit-blue: #7fd4ff;
+  --candle: #ffb84d;
+  --bg-dim: #1a0e13;
+  --border-dim: #3a2228;
+}
+
+body {
+  margin: 0;
+  background-color: var(--cabinet);
+  color: var(--bone);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+}
+
+.event-credit {
+  font-size: 0.82rem;
+  color: #c7b9aa;
+  margin: 0;
+}
+
+.event-credit a {
+  color: var(--phosphor);
+  text-decoration: underline;
+}
