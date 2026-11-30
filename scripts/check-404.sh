@@ -14,7 +14,7 @@ check_status() {
   local path="$1"
   local expected="$2"
   local code
-  code=$(curl -s -o /dev/null -w "%{http_code}" "${BASE_URL}${path}" || echo "000")
+  code=$(curl --noproxy "*" -s -o /dev/null -w "%{http_code}" "${BASE_URL}${path}" || echo "000")
   if [ "$code" = "$expected" ]; then
     echo "  [PASS] ${path} returned HTTP ${code} (expected ${expected})"
   else
@@ -34,7 +34,7 @@ check_status "/ghost/" "404"
 
 echo ""
 echo "2. Checking 404 Page Content & Escape Link..."
-PAGE_404=$(curl -s "${BASE_URL}/ghost" || echo "")
+PAGE_404=$(curl --noproxy "*" -s "${BASE_URL}/ghost" || echo "")
 
 if echo "$PAGE_404" | grep -q 'href="/"'; then
   echo "  [PASS] 404 page contains valid Home escape link href=\"/\""
@@ -65,7 +65,7 @@ fi
 
 echo ""
 echo "4. Checking Attribution & Title Constraints..."
-PAGE_INDEX=$(curl -s "${BASE_URL}/" || echo "")
+PAGE_INDEX=$(curl --noproxy "*" -s "${BASE_URL}/" || echo "")
 
 # Verify haX.baby credit is present
 if echo "$PAGE_404" | grep -q 'haX\.baby'; then
